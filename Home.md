@@ -1,6 +1,4 @@
 # 1. Introduction
-The Introduction section provides an overview of the Requirements Specifications and the scope of the system. The introduction section is divided into 4 subsections. A general introduction should not be provided, only subsections should be developed.
-
 # 1.1 Purpose
 Delineate the purpose of the software to be specified. Define the reason(s) for which the software is being developed or modified.
 
@@ -13,8 +11,6 @@ Describe the scope of the software under consideration by:
 * d) Being consistent with similar statements in higher-level specifications (e.g., the system requirements specification), if they exist.
 
 #  1.3. Product Overview
-The Product Overview subsection presents the software system context and design, and discusses the project's background. A general product overview should not be provided, only subsubsections should be developed.
-   
 # 1.3.1. Product perspective
 Define the system's relationship to other related products. If the product is an element of a larger system, then relate the requirements of that larger system to the functionality of the product covered by the SRS.
 
