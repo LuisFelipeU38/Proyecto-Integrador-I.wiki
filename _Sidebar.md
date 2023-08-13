@@ -1,7 +1,7 @@
 **[1. Introduction](Home#heading--1)**
 
-* 1.1 **Purpose **
-* 1.2 **Scope **
+* **[1.1 Purpose](Home#heading--1)**
+* 1.2 Scope 
 * 1.3 Product Overview 
     * 1.3.1 Product perspective 
     * 1.3.2 Product Functions 
