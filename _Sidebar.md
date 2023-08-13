@@ -18,5 +18,4 @@
 
 **[4. Video](Video#heading--1)**
 
-[Project management](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/Project-management)
-
+**[4. Project Management](Project_Management#heading--1)**
