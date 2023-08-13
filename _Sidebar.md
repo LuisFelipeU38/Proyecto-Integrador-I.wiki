@@ -1,4 +1,3 @@
-1. Introduction
 **[1. Introduction](Introduction#heading--1)**
 
 1.1
