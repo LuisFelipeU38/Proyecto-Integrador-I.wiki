@@ -1,4 +1,4 @@
-**[1. Introduction](Introduction#heading--1)**
+**[1. Introduction](Home#heading--1)**
 
 1.1
 1.2
