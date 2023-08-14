@@ -39,35 +39,30 @@ Define all inputs into and outputs from the software system. Each interface defi
 * **FR19**: If the trainer needs to give information to players, the system shall send an alert or message to the registered email or phone.
 * **FR20**: If the players needs to give information to players, the system shall send an alert or message to the registered email or phone.
 
-
-
-
-
 # 3.3. Usability requirements
-Define usability (quality in use) requirements. Usability requirements and objectives for the software system include measurable effectiveness, efficiency, and satisfaction criteria in specific contexts of use.
 
-Each team must define at least 5 usability requirements.
+* **UR01**: The system shall ensure that players can complete the player registration process within a maximum of 5 minutes, promoting effective onboarding, and reducing time-consuming tasks.
+
+* **UR02**: The interface shall offer intuitive and logically organized navigation, supporting efficient access to desired functionalities for both players and administrators.
+
+* **UR03**: The system shall maintain consistent usability across various devices, including desktop and mobile platforms, to ensure users' satisfaction regardless of the chosen device.
+
+* **UR04**: The system shall prominently present essential information and critical actions related to registration, payment processing, and administrative tasks, reducing the need for users to search for key features.
+
+* **UR05**: The system shall maintain a low error rate, not exceeding 2%, during critical tasks such as payment processing, ensuring users' successful completion of essential actions without encountering significant errors.
 
 # 3.4. Performance requirements
-A requirement that defines the extent or how well, and under what conditions, a function or task is to be performed. These are quantitative requirements of system performance and are verifiable individually. Note that there may be more than one performance requirement associated with a single function, functional requirement, or task. Specify both the static and the dynamic numerical requirements placed on the software or on human interaction with the software as a whole. Static numerical requirements may include the following: 
-* a) The number of terminals to be supported; 
-* b) The number of simultaneous users to be supported; 
-* c) Amount and type of information to be handled
-Dynamic numerical requirements may include, for example, the numbers of transactions and tasks and the amount of data to be processed within certain time periods for both normal and peak workload conditions.
+* **PR01**: The system shall support a minimum of 20 terminals accessing the web application simultaneously, ensuring responsive user interaction under standard load conditions.
 
-Each team must define at least 5 performance requirements.
+* **PR02**: The system shall accommodate a minimum of 200 simultaneous users across all functionalities, maintaining smooth user experience without notable performance degradation.
 
+* **PR03**: The system shall handle and process a minimum of 200 player registration transactions and 100 payment transactions per hour during peak load periods, while maintaining a maximum response time of 3 seconds per transaction.
+
+* **PR04**: The system shall promptly display player profiles, statistics, and tournament schedules for a minimum of 100 players, ensuring page load times of no more than 4 seconds for each action.
+
+* **PR05**: The system shall manage a minimum of 1000 player profiles, 500 administrator profiles, and 2000 transaction records while ensuring efficient data retrieval, insertion, and modification operations completed within 1.5 seconds for individual records.
 
 # 3.5. Logical database requirements
-Specify the logical requirements for any information that is to be placed into a database, including: 
-* a) Types of information used by various functions; 
-* b) Frequency of use; 
-* c) Accessing capabilities; 
-* d) Data entities and their relationships; 
-* e) Integrity constraints; 
-* f) Data retention requirements. 
-
-Each team must define at least 5 logical database requirements.
 
 * **LDR01**: The database shall store player profiles, including personal information, contact details, and enrollment status. Player information shall be frequently accessed during registration, payment, and administrative tasks.
 
