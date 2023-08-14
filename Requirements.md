@@ -51,6 +51,31 @@ Functional requirements describe the system or system element functions or tasks
 
 Each team must define at least 20 functional requirements.
 
+* The system shall allow all the possible users see the web page
+* The system shall allow players to register to the club
+* The payment system shall be able to make registration payments	
+* The player system shall allow the players to view their status and relevant information
+* If the club administration needs to give information to players, the system shall send an alert or message to the registered email or phone
+* If the club administration attempts to search a player, the player system shall	display the player information and statistics		
+* If players experience technical issues during registration or payment the system should provide a friendly interface to report the issue and receive assistance
+* If a player attempts to register with incomplete information the system should display an error message and prevent registration until all details are provided
+* The system should display to users a board with information or news		
+* If the club administration request need to export player data	the system will	offer the option to export player statistics to a downloadable file format			
+ * The system may allow the players and the staff to communicate with an in-app messaging interface		
+ * If you want to customize the website the system may allow the user to change the background in the web page between black and white
+ * The system shall provide user roles and permissions		
+* The payment system shall support multiple payment methods	
+ * The system shall store registration history	
+ * The system shall provide multi-language support	
+ * The system shall integrate social media sharing	
+ * The system shall implement two-factor authentication	
+* If the trainer needs to give information to players the system shall send an alert or message to the registered email or phone
+* If the players needs to give information to players the system shall send an alert or message to the registered email or phone
+
+
+
+
+
 # 3.3. Usability requirements
 Define usability (quality in use) requirements. Usability requirements and objectives for the software system include measurable effectiveness, efficiency, and satisfaction criteria in specific contexts of use.
 
