@@ -23,7 +23,7 @@ The "DevSport" web application will provide the following functionality:
 
 * **Player Search and Management:** Club administrators can search for specific players within the system and manage their records, including personal information and enrollment status.
 
-Email Communication: Administrators can send email notifications to players regarding upcoming tournaments, matches, or other relevant announcements.
+**Email Communication:** Administrators can send email notifications to players regarding upcoming tournaments, matches, or other relevant announcements.
 
 **c) Application and Benefits:**
 The "DevSport" software application is designed to be used by football academies for streamlining their administrative processes. Its application encompasses the management of player registrations, payments, and communication. The primary benefits, objectives, and goals of the application include:
