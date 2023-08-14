@@ -5,10 +5,36 @@ The purpose of developing **DevSports** software is to offer a modernized and ef
 # 1.2 Scope
 
 Describe the scope of the software under consideration by: 
-* a) Identifying the software product(s) to be produced by name (e.g., Host DBMS, Report Generator, etc.); 
-* b) Explaining what the software product(s) will do; 
-* c) Describing the application of the software being specified, including relevant benefits, objectives, and goals; 
-* d) Being consistent with similar statements in higher-level specifications (e.g., the system requirements specification), if they exist.
+* a) Software Product(s) to be Produced:
+ The software product to be produced is the "DevSport" web application.
+
+* b) Functionality of the Software:
+The "DevSport" web application will provide the following functionality:
+
+* **Player Registration:** The application will allow players to register for the football academy by providing their personal details, contact information, and any necessary documentation.
+
+* **Payment Processing:** Players or their guardians will be able to make registration payments online through the application. Secure payment gateways will be integrated to facilitate this process.
+
+* **Enrollment Status Tracking:** Players can log in to the application to check their enrollment status, including confirmation of registration, payment status, and any relevant updates.
+
+* **Player Statistics Viewing:** Club administrators will have access to view and manage player statistics, aiding in player development, performance analysis, and talent identification.
+
+* **Player Search and Management:** Club administrators can search for specific players within the system and manage their records, including personal information and enrollment status.
+
+Email Communication: Administrators can send email notifications to players regarding upcoming tournaments, matches, or other relevant announcements.
+
+* c) Application and Benefits:
+The "DevSport" software application is designed to be used by football academies for streamlining their administrative processes. Its application encompasses the management of player registrations, payments, and communication. The primary benefits, objectives, and goals of the application include:
+
+* **Efficiency:** The application aims to enhance the efficiency of administrative processes by digitizing and automating tasks such as registration, payment processing, and communication. This reduces manual efforts and potential errors.
+
+* **Transparency:** Players will have access to real-time updates on their enrollment status, fostering transparency and engagement with the academy.
+
+* **Data Accuracy:** By centralizing player data and statistics, the application ensures accurate and up-to-date records, contributing to better decision-making and player development.
+
+* **Convenience:** Players and administrators can access the application from any location with internet access, improving convenience and accessibility.
+
+* **Organizational Structure:** The application promotes a more organized structure within football academies by standardizing processes and maintaining consistent records.
 
 #  1.3. Product Overview
 # 1.3.1. Product perspective
