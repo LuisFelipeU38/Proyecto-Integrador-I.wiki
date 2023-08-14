@@ -78,3 +78,27 @@ Define all inputs into and outputs from the software system. Each interface defi
 # 3.6. Design constraints
 A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.
 
+* **DC01**: The system must incorporate the existing user authentication mechanism from the legacy system.
+
+* **DC02**: The system must adhere to data protection regulations without compromising user privacy.
+
+* **DC03**: The system must utilize a third-party payment gateway for payment processing.
+
+* **DC04**: The system's interfaces must be designed to be mobile-responsive.
+
+* **DC05**: Sensitive user data must be encrypted during transmission and storage.
+
+* **DC06**: The system must be designed to accommodate future growth without requiring architectural changes.
+
+* **DC07**: The database design must enforce referential integrity constraints.
+
+* **DC08**: The system must support localization for multiple languages.
+
+* **DC09**: The system's interfaces must work consistently across major web browsers.
+
+* **DC10**: The system must be optimized for acceptable performance levels.
+
+* **DC11**: The system must implement regular data backups and a disaster recovery plan.
+
+* **DC12**: The development process must adhere to the project timeline.
+
