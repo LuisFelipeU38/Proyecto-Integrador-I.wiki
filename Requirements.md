@@ -1,34 +1,4 @@
 # 3. Specific requirements
-Each requirement shall possess the following characteristics:
-Necessary. The requirement defines an essential capability, characteristic, constraint, and/or quality factor. If it is removed or deleted, a deficiency will exist, which cannot be fulfilled by other capabilities of the product or process.
-Implementation Free. The requirement, while addressing what is necessary and sufficient in the system, avoids placing unnecessary constraints on the architectural design. The objective is to be implementation independent. The requirement states what is required, not how the requirement should be met.
-Unambiguous. The requirement is stated in such a way so that it can be interpreted in only one way. The requirement is stated simply and is easy to understand. 
-Consistent. The requirement is free of conflicts with other requirements. 
-Complete. The stated requirement needs no further amplification because it is measurable and sufficiently describes the capability and characteristics to meet the stakeholder's need. 
-Singular. The requirement statement includes only one requirement with no use of conjunctions. 
-Feasible. The requirement is technically achievable, does not require major technological advances, and fits within system constraints (e.g., cost, schedule, technical, legal, regulatory) with acceptable risk. 
-Traceable. The requirement is upwards traceable to specific documented stakeholder statement(s) of need, higher tier requirement, or other source (e.g., a trade or design study). The requirement is also downwards traceable to the specific requirements in the lower tier requirements specification or other system definition artefacts. That is, all parent-child relationships for the requirement are identified in tracing such that the requirement traces to its source and implementation. 
-Verifiable. The requirement has the means to prove that the system satisfies the specified requirement. Evidence may be collected that proves that the system can satisfy the specified requirement. Verifiability is enhanced when the requirement is measurable.
-
-Requirements should state 'what' is needed, not 'how'. Vague and general terms shall be avoided. They result in requirements that are often difficult or even impossible to verify or may allow for multiple interpretations. The following are types of unbounded or ambiguous terms: 
-Superlatives (such as 'best', 'most') 
-Subjective language (such as 'user friendly', 'easy to use', 'cost effective') 
-Vague pronouns (such as 'it', 'this', 'that') 
-Ambiguous adverbs and adjectives (such as 'almost always', 'significant', 'minimal') 
-Open-ended, non-verifiable terms (such as 'provide support', 'but not limited to', 'as a minimum')
-Comparative phrases (such as 'better than', 'higher quality')
-Loopholes (such as 'if possible', 'as appropriate', 'as applicable') 
-Negative statements (such as statements of system capability not to be provided)
-
-
-To describe each requirement, you should use the requirements writing template presented in section 5 Proposing a new requirements specification template (see: Towards a new template for the specification of requirements in semi-structured natural language or https://www.researchgate.net/publication/339396006_Towards_a_new_template_for_the_specification_of_requirements_in_semi-structured_natural_language).
-
- 
-Identify each requirement with a unique code. For example, FR01 (for functional requirements), PR02 (for performance requirements), UR03 (for usability requirements) ...
-
-
-
-Develop the following subsections.
 
 # 3.1. External interfaces
 Define all inputs into and outputs from the software system. Each interface defined should include the following content: 
@@ -51,26 +21,26 @@ Functional requirements describe the system or system element functions or tasks
 
 Each team must define at least 20 functional requirements.
 
-* The system shall allow all the possible users see the web page
-* The system shall allow players to register to the club
-* The payment system shall be able to make registration payments	
-* The player system shall allow the players to view their status and relevant information
-* If the club administration needs to give information to players, the system shall send an alert or message to the registered email or phone
-* If the club administration attempts to search a player, the player system shall	display the player information and statistics		
-* If players experience technical issues during registration or payment the system should provide a friendly interface to report the issue and receive assistance
-* If a player attempts to register with incomplete information the system should display an error message and prevent registration until all details are provided
-* The system should display to users a board with information or news		
-* If the club administration request need to export player data	the system will	offer the option to export player statistics to a downloadable file format			
- * The system may allow the players and the staff to communicate with an in-app messaging interface		
- * If you want to customize the website the system may allow the user to change the background in the web page between black and white
- * The system shall provide user roles and permissions		
-* The payment system shall support multiple payment methods	
- * The system shall store registration history	
- * The system shall provide multi-language support	
- * The system shall integrate social media sharing	
- * The system shall implement two-factor authentication	
-* If the trainer needs to give information to players the system shall send an alert or message to the registered email or phone
-* If the players needs to give information to players the system shall send an alert or message to the registered email or phone
+* **FR01:** The system shall allow all the possible users see the web page.
+* **FR02:** The system shall allow players to register to the club.
+* **FR03:** The payment system shall be able to make registration payments.
+* **FR04**: The player system shall allow the players to view their status and relevant information.
+* **FR05**: If the club administration needs to give information to players, the system shall send an alert or message to the registered email or phone.
+* **FR06**: If the club administration attempts to search a player, the player system shall display the player information and statistics.
+* **FR07**: If players experience technical issues during registration or payment the system should provide a friendly interface to report the issue and receive assistance.
+* **FR08**: If a player attempts to register with incomplete information the system should display an error message and prevent registration until all details are provided.
+* **FR09**: The system should display to users a board with information or news.
+* **FR10**: If the club administration request need to export player data, the system will offer the option to export player statistics to a downloadable file format.
+* **FR11**: The system may allow the players and the staff to communicate with an in-app messaging interface.
+* **FR12**: If you want to customize the website, the system may allow the user to change the background in the web page between black and white.
+* **FR13**: The system shall provide user roles and permissions.
+* **FR14**: The payment system shall support multiple payment methods.
+* **FR15**: The system shall store registration history.
+* **FR16**: The system shall provide multi-language support.
+* **FR17**: The system shall integrate social media sharing.
+* **FR18**: The system shall implement two-factor authentication.
+* **FR19**: If the trainer needs to give information to players, the system shall send an alert or message to the registered email or phone.
+* **FR20**: If the players needs to give information to players, the system shall send an alert or message to the registered email or phone.
 
 
 
@@ -90,6 +60,7 @@ Dynamic numerical requirements may include, for example, the numbers of transact
 
 Each team must define at least 5 performance requirements.
 
+
 # 3.5. Logical database requirements
 Specify the logical requirements for any information that is to be placed into a database, including: 
 * a) Types of information used by various functions; 
@@ -100,6 +71,17 @@ Specify the logical requirements for any information that is to be placed into a
 * f) Data retention requirements. 
 
 Each team must define at least 5 logical database requirements.
+
+* **LDR01**: The database shall store player profiles, including personal information, contact details, and enrollment status. Player information shall be frequently accessed during registration, payment, and administrative tasks.
+
+* **LDR02**: Club administrators shall have read and write access to player data, enabling them to update enrollment status, input statistics, and send notifications. Players shall have read-only access to their profiles.
+
+* **LDR03**: The database shall have entities for "Players," "Administrators," and "Transactions." Players are associated with administrators who manage their data. Transactions link players to payment records.
+
+* **LDR04**: The database shall enforce a unique constraint on player email addresses to prevent duplicate registrations. It shall also ensure that transactions are associated with valid player IDs.
+
+* **LDR05**: The database shall store tournament and match schedules, including dates, locations, and participating teams. This information will be frequently accessed by players, administrators, and staff to coordinate events.
+
 
 # 3.6. Design constraints
 A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.
