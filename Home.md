@@ -5,6 +5,8 @@ The purpose of developing **DevSports** software is to offer a modernized and ef
 # 1.2 Scope
 
 Describe the scope of the software under consideration by: 
+
+
 **a) Software Product(s) to be Produced:**
  The software product to be produced is the "DevSport" web application.
 
