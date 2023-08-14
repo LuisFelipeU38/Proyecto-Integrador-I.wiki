@@ -5,10 +5,10 @@ The purpose of developing **DevSports** software is to offer a modernized and ef
 # 1.2 Scope
 
 Describe the scope of the software under consideration by: 
-* a) Software Product(s) to be Produced:
+**a) Software Product(s) to be Produced:**
  The software product to be produced is the "DevSport" web application.
 
-* b) Functionality of the Software:
+**b) Functionality of the Software:**
 The "DevSport" web application will provide the following functionality:
 
 * **Player Registration:** The application will allow players to register for the football academy by providing their personal details, contact information, and any necessary documentation.
@@ -23,7 +23,7 @@ The "DevSport" web application will provide the following functionality:
 
 Email Communication: Administrators can send email notifications to players regarding upcoming tournaments, matches, or other relevant announcements.
 
-* c) Application and Benefits:
+**c) Application and Benefits:**
 The "DevSport" software application is designed to be used by football academies for streamlining their administrative processes. Its application encompasses the management of player registrations, payments, and communication. The primary benefits, objectives, and goals of the application include:
 
 * **Efficiency:** The application aims to enhance the efficiency of administrative processes by digitizing and automating tasks such as registration, payment processing, and communication. This reduces manual efforts and potential errors.
