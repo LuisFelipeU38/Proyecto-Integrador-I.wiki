@@ -17,9 +17,6 @@ Define all inputs into and outputs from the software system. Each interface defi
 
 
 # 3.2. Functions
-Functional requirements describe the system or system element functions or tasks to be performed. Define the fundamental actions that must take place in the software in accepting and processing the inputs and in processing and generating the outputs.
-
-Each team must define at least 20 functional requirements.
 
 * **FR01:** The system shall allow all the possible users see the web page.
 * **FR02:** The system shall allow players to register to the club.
