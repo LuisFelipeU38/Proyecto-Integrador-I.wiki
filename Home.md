@@ -106,18 +106,18 @@ DevSports is designed to serve a diverse range of users, including players, admi
 
 # 1.3.4. Limitations
 
-Provide a general description of any other items that will limit the supplier's options, including: 
-* a) Regulatory policies; 
-* b) Hardware limitations (e.g., signal timing requirements); 
-* c) Interfaces to other applications; 
-* d) Parallel operation; 
-* e) Audit functions;
-* f) Control functions; 
-* g) Signal handshake protocols (e.g., XON-XOFF, ACK-NACK); 
-* h) Quality requirements (e.g., reliability); 
-* i) Criticality of the application; 
-* j) Safety and security considerations; 
-* k) Physical/mental considerations.
+* a) Regulatory policies: This might include data protection regulations (e.g., GDPR), accessibility standards (e.g., WCAG), industry-specific regulations. 
+* b) Hardware limitations (e.g., signal timing requirements): Any hardware that can connect to the internet. 
+* c) Interfaces to other applications: There's no need. 
+* d) Parallel operation: There's no need. 
+* e) Audit functions: There's no need.
+* f) Control functions: The user can only connect from one device at a time, the content is for all ages.
+ 
+* g) Signal handshake protocols (e.g., XON-XOFF, ACK-NACK): HTTPS.
+* h) Quality requirements (e.g., reliability): We need the software to have a quick response for actions of no more than 5 seconds, for payments of 5 to 10 minutes and for sending information 2 to 3 minutes. 
+* i) Criticality of the application: We need software to help you in the digital transformation of soccer academies. 
+* j) Safety and security considerations: The player will only be able to access his own data, in the database he will not be able to see the usernames or the passwords. 
+* k) Physical/mental considerations: Any person with use of reason can access the page.
 
 # 1.4. Definitions
 
