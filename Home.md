@@ -40,20 +40,10 @@ The "DevSport" software application is designed to be used by football academies
 
 #  1.3. Product Overview
 # 1.3.1. Product perspective
-Define the system's relationship to other related products. If the product is an element of a larger system, then relate the requirements of that larger system to the functionality of the product covered by the SRS.
+In our case it does not apply since the system that will be created is not part of any other larger system.
 
-If the product is an element of a larger system, then identify the interfaces between the product covered by the SRS and the larger system of which the product is an element. A block diagram showing the major elements of the larger system, interconnections, and external interfaces can be helpful. Describe how the software operates within the following constraints: 
-*  a) System interfaces; 
-*  b) User interfaces; 
-*  c) Hardware interfaces; 
-*  d) Software interfaces;
-*  e) Communications interfaces; 
-*  f) Memory; 
-*  g) Operations; 
-*  h) Site adaptation requirements.
 
 # 1.3.2. Product functions
-Describe major system capabilities, conditions, and constraints. 
 
 ### **Major System Capabilities:**
 
@@ -100,7 +90,6 @@ Describe major system capabilities, conditions, and constraints.
 * **Third-Party Integrations:** Integrating payment gateways and email services might be subject to third-party constraints.
 
 # 1.3.3. User characteristics
-Describe those general characteristics of the intended groups of users of the product including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise. 
 
 DevSports is designed to serve a diverse range of users, including players, administrators, staff members, parents, regular users, and sponsors. The web application is user-friendly, ensuring a straightforward experience. Users only require a web connection and basic familiarity with using devices like PCs or mobile devices.
 
