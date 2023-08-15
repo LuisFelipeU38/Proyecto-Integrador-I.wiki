@@ -124,5 +124,5 @@ DevSports is designed to serve a diverse range of users, including players, admi
 Spell out or define all acronyms and abbreviations used in the documents.
 List, in alphabetical order, the definitions of the technical concepts used in the SRS document. 
 
-**DevSports**: WebPage develod by the team members.
-**SRS**: System Requirements Specifications
+* **DevSports**: WebPage develod by the team members.
+* **SRS**: System Requirements Specifications
