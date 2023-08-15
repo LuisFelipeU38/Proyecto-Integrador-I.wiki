@@ -1,19 +1,75 @@
 # 3. Specific requirements
 
 # 3.1. External interfaces
-Define all inputs into and outputs from the software system. Each interface defined should include the following content: 
-* a) Name of item; 
-* b) Description of purpose; 
-* c) Source of input or destination of output; 
-* d) Valid range, accuracy, and/or tolerance;
-* e) Units of measure; 
-* f) Timing; 
-* g) Relationships to other inputs/outputs; 
-* h) Screen formats/organization; 
-* i) Window formats/organization; 
-* j) Data formats; 
-* k) Command formats; 
-* l) Endmessages.
+
+a) Name: User Registration Form
+b) Description: This interface enables new users to register for the system by providing their personal information and contact details.
+c) Source: New users accessing the web application.
+d) Valid Range, Accuracy, and/or Tolerance: User-provided information must adhere to defined data validation rules.
+e) Units of Measure: N/A
+f) Timing: Users can access the registration form at any time.
+g) Relationships to Other Inputs/Outputs: This input may trigger account creation and generate confirmation emails.
+h) Screen Formats/Organization: User-friendly form with labeled fields and validation messages.
+i) Window Formats/Organization: N/A
+j) Data Formats: Form input fields include text, email, date, etc.
+k) Command Formats: N/A
+l) End Messages: Upon successful registration, a confirmation message is displayed.
+
+Player Profile Display
+a) Name: Player Profile Display
+b) Description: This interface shows the detailed profile of a player, including personal information, enrollment status, and statistics.
+c) Source: User or administrator accessing player profiles.
+d) Valid Range, Accuracy, and/or Tolerance: Data accuracy is maintained as per user input or administrator update.
+e) Units of Measure: N/A
+f) Timing: Profiles are displayed upon user or administrator request.
+g) Relationships to Other Inputs/Outputs: May link to transaction history, statistics, and messaging functionalities.
+h) Screen Formats/Organization: Neatly organized profile layout with relevant sections.
+i) Window Formats/Organization: N/A
+j) Data Formats: Displayed data includes text, numbers, dates, and images.
+k) Command Formats: N/A
+l) End Messages: N/A
+
+Payment Confirmation
+a) Name: Payment Confirmation
+b) Description: This interface confirms successful payment processing for player registration fees.
+c) Source: Payment system upon successful transaction completion.
+d) Valid Range, Accuracy, and/or Tolerance: Ensures accurate transaction amount and payment details.
+e) Units of Measure: Currency (e.g., USD, EUR)
+f) Timing: Displayed immediately after successful payment.
+g) Relationships to Other Inputs/Outputs: Links to player profiles and enrollment status.
+h) Screen Formats/Organization: Simple confirmation message with payment details.
+i) Window Formats/Organization: N/A
+j) Data Formats: Displayed payment information includes text and numbers.
+k) Command Formats: N/A
+l) End Messages: N/A
+
+Tournament Schedule Display
+a) Name: Tournament Schedule Display
+b) Description: This interface shows upcoming tournament and match schedules for players, administrators, and staff.
+c) Source: Users or administrators accessing the schedule section.
+d) Valid Range, Accuracy, and/or Tolerance: Ensures accurate dates, times, and locations of events.
+e) Units of Measure: Date and time formats (e.g., DD/MM/YYYY, HH:MM AM/PM)
+f) Timing: Schedule is accessible at all times, with real-time updates.
+g) Relationships to Other Inputs/Outputs: Links to event details, team information, and player profiles.
+h) Screen Formats/Organization: Calendar-style layout with event details and filters.
+i) Window Formats/Organization: N/A
+j) Data Formats: Displayed schedule information includes text, dates, and times.
+k) Command Formats: N/A
+l) End Messages: N/A
+
+Messaging System
+a) Name: Messaging System
+b) Description: This interface allows users, administrators, and staff to send and receive messages within the application.
+c) Source: Users or administrators initiating messages.
+d) Valid Range, Accuracy, and/or Tolerance: Ensures proper message formatting and content.
+e) Units of Measure: N/A
+f) Timing: Messages can be sent and received in real-time.
+g) Relationships to Other Inputs/Outputs: Linked to user profiles and event notifications.
+h) Screen Formats/Organization: User-friendly chat-style interface with message history.
+i) Window Formats/Organization: N/A
+j) Data Formats: Message content includes text and potentially attachments.
+k) Command Formats: N/A
+l) End Messages: N/A
 
 
 # 3.2. Functions
