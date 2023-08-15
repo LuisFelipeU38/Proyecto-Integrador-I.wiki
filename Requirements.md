@@ -30,46 +30,46 @@
 * l) End Messages: N/A
 
 ## Payment Confirmation
-a) Name: Payment Confirmation
-b) Description: This interface confirms successful payment processing for player registration fees.
-c) Source: Payment system upon successful transaction completion.
-d) Valid Range, Accuracy, and/or Tolerance: Ensures accurate transaction amount and payment details.
-e) Units of Measure: Currency (e.g., USD, EUR)
-f) Timing: Displayed immediately after successful payment.
-g) Relationships to Other Inputs/Outputs: Links to player profiles and enrollment status.
-h) Screen Formats/Organization: Simple confirmation message with payment details.
-i) Window Formats/Organization: N/A
-j) Data Formats: Displayed payment information includes text and numbers.
-k) Command Formats: N/A
-l) End Messages: N/A
+* a) Name: Payment Confirmation
+* b) Description: This interface confirms successful payment processing for player registration fees.
+* c) Source: Payment system upon successful transaction completion.
+* d) Valid Range, Accuracy, and/or Tolerance: Ensures accurate transaction amount and payment details.
+* e) Units of Measure: Currency (e.g., USD, EUR)
+* f) Timing: Displayed immediately after successful payment.
+* g) Relationships to Other Inputs/Outputs: Links to player profiles and enrollment status.
+* h) Screen Formats/Organization: Simple confirmation message with payment details.
+* i) Window Formats/Organization: N/A
+* j) Data Formats: Displayed payment information includes text and numbers.
+* k) Command Formats: N/A
+* l) End Messages: N/A
 
 ## Tournament Schedule Display
-a) Name: Tournament Schedule Display
-b) Description: This interface shows upcoming tournament and match schedules for players, administrators, and staff.
-c) Source: Users or administrators accessing the schedule section.
-d) Valid Range, Accuracy, and/or Tolerance: Ensures accurate dates, times, and locations of events.
-e) Units of Measure: Date and time formats (e.g., DD/MM/YYYY, HH:MM AM/PM)
-f) Timing: Schedule is accessible at all times, with real-time updates.
-g) Relationships to Other Inputs/Outputs: Links to event details, team information, and player profiles.
-h) Screen Formats/Organization: Calendar-style layout with event details and filters.
-i) Window Formats/Organization: N/A
-j) Data Formats: Displayed schedule information includes text, dates, and times.
-k) Command Formats: N/A
-l) End Messages: N/A
+* a) Name: Tournament Schedule Display
+* b) Description: This interface shows upcoming tournament and match schedules for players, administrators, and staff.
+* c) Source: Users or administrators accessing the schedule section.
+* d) Valid Range, Accuracy, and/or Tolerance: Ensures accurate dates, times, and locations of events.
+* e) Units of Measure: Date and time formats (e.g., DD/MM/YYYY, HH:MM AM/PM)
+* f) Timing: Schedule is accessible at all times, with real-time updates.
+* g) Relationships to Other Inputs/Outputs: Links to event details, team information, and player profiles.
+* h) Screen Formats/Organization: Calendar-style layout with event details and filters.
+* i) Window Formats/Organization: N/A
+* j) Data Formats: Displayed schedule information includes text, dates, and times.
+* k) Command Formats: N/A
+* l) End Messages: N/A
 
 ## Messaging System
-a) Name: Messaging System
-b) Description: This interface allows users, administrators, and staff to send and receive messages within the application.
-c) Source: Users or administrators initiating messages.
-d) Valid Range, Accuracy, and/or Tolerance: Ensures proper message formatting and content.
-e) Units of Measure: N/A
-f) Timing: Messages can be sent and received in real-time.
-g) Relationships to Other Inputs/Outputs: Linked to user profiles and event notifications.
-h) Screen Formats/Organization: User-friendly chat-style interface with message history.
-i) Window Formats/Organization: N/A
-j) Data Formats: Message content includes text and potentially attachments.
-k) Command Formats: N/A
-l) End Messages: N/A
+* a) Name: Messaging System
+* b) Description: This interface allows users, administrators, and staff to send and receive messages within the application.
+* c) Source: Users or administrators initiating messages.
+* d) Valid Range, Accuracy, and/or Tolerance: Ensures proper message formatting and content.
+* e) Units of Measure: N/A
+* f) Timing: Messages can be sent and received in real-time.
+* g) Relationships to Other Inputs/Outputs: Linked to user profiles and event notifications.
+* h) Screen Formats/Organization: User-friendly chat-style interface with message history.
+* i) Window Formats/Organization: N/A
+* j) Data Formats: Message content includes text and potentially attachments.
+* k) Command Formats: N/A
+* l) End Messages: N/A
 
 
 # 3.2. Functions
