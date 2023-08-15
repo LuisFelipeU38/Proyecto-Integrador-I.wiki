@@ -1,35 +1,35 @@
 # 3. Specific requirements
 
 # 3.1. External interfaces
+## Registration Form
+* a) Name: User Registration Form
+* b) Description: This interface enables new users to register for the system by providing their personal information and contact details.
+* c) Source: New users accessing the web application.
+* d) Valid Range, Accuracy, and/or Tolerance: User-provided information must adhere to defined data validation rules.
+* e) Units of Measure: N/A
+* f) Timing: Users can access the registration form at any time.
+* g) Relationships to Other Inputs/Outputs: This input may trigger account creation and generate confirmation emails.
+* h) Screen Formats/Organization: User-friendly form with labeled fields and validation messages.
+* i) Window Formats/Organization: N/A
+* j) Data Formats: Form input fields include text, email, date, etc.
+* k) Command Formats: N/A
+* l) End Messages: Upon successful registration, a confirmation message is displayed.
 
-a) Name: User Registration Form
-b) Description: This interface enables new users to register for the system by providing their personal information and contact details.
-c) Source: New users accessing the web application.
-d) Valid Range, Accuracy, and/or Tolerance: User-provided information must adhere to defined data validation rules.
-e) Units of Measure: N/A
-f) Timing: Users can access the registration form at any time.
-g) Relationships to Other Inputs/Outputs: This input may trigger account creation and generate confirmation emails.
-h) Screen Formats/Organization: User-friendly form with labeled fields and validation messages.
-i) Window Formats/Organization: N/A
-j) Data Formats: Form input fields include text, email, date, etc.
-k) Command Formats: N/A
-l) End Messages: Upon successful registration, a confirmation message is displayed.
+## Player Profile Display
+* a) Name: Player Profile Display
+* b) Description: This interface shows the detailed profile of a player, including personal information, enrollment status, and statistics.
+* c) Source: User or administrator accessing player profiles.
+* d) Valid Range, Accuracy, and/or Tolerance: Data accuracy is maintained as per user input or administrator update.
+* e) Units of Measure: N/A
+* f) Timing: Profiles are displayed upon user or administrator request.
+* g) Relationships to Other Inputs/Outputs: May link to transaction history, statistics, and messaging functionalities.
+* h) Screen Formats/Organization: Neatly organized profile layout with relevant sections.
+* i) Window Formats/Organization: N/A
+* j) Data Formats: Displayed data includes text, numbers, dates, and images.
+* k) Command Formats: N/A
+* l) End Messages: N/A
 
-Player Profile Display
-a) Name: Player Profile Display
-b) Description: This interface shows the detailed profile of a player, including personal information, enrollment status, and statistics.
-c) Source: User or administrator accessing player profiles.
-d) Valid Range, Accuracy, and/or Tolerance: Data accuracy is maintained as per user input or administrator update.
-e) Units of Measure: N/A
-f) Timing: Profiles are displayed upon user or administrator request.
-g) Relationships to Other Inputs/Outputs: May link to transaction history, statistics, and messaging functionalities.
-h) Screen Formats/Organization: Neatly organized profile layout with relevant sections.
-i) Window Formats/Organization: N/A
-j) Data Formats: Displayed data includes text, numbers, dates, and images.
-k) Command Formats: N/A
-l) End Messages: N/A
-
-Payment Confirmation
+## Payment Confirmation
 a) Name: Payment Confirmation
 b) Description: This interface confirms successful payment processing for player registration fees.
 c) Source: Payment system upon successful transaction completion.
@@ -43,7 +43,7 @@ j) Data Formats: Displayed payment information includes text and numbers.
 k) Command Formats: N/A
 l) End Messages: N/A
 
-Tournament Schedule Display
+## Tournament Schedule Display
 a) Name: Tournament Schedule Display
 b) Description: This interface shows upcoming tournament and match schedules for players, administrators, and staff.
 c) Source: Users or administrators accessing the schedule section.
@@ -57,7 +57,7 @@ j) Data Formats: Displayed schedule information includes text, dates, and times.
 k) Command Formats: N/A
 l) End Messages: N/A
 
-Messaging System
+## Messaging System
 a) Name: Messaging System
 b) Description: This interface allows users, administrators, and staff to send and receive messages within the application.
 c) Source: Users or administrators initiating messages.
