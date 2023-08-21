@@ -4,3 +4,7 @@ Record weekly meetings (each student should answer: What did you do last week? W
 Report retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?).
 
 Develop class assignments and add them to the wiki
+
+Weekly Meetings:
+We did the weekly meetings on discord, these were held on Fridays after we all finished classes. We reviewed what we had to do for this week and decided how we would do it, when, and distributed the work if necessary. Sometimes we also had meetings at the university, since we shared classes, so we took the opportunity to talk about work and what we had to do.
+
