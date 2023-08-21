@@ -14,13 +14,40 @@ It was a holiday so we didn't have class, so the project hadn't started yet.
 This was the first week of the project so we all did the same, We formed the team and gave ideas about what we can do, we decided that this would be DevSports and the page for soccer academies. Finally on Friday we met to talk about the first stage, and during the weekend we created the github, made the requirements and the vision of the product.
 # Week 3:
 ## David:
+* I did the django/github assignment
+* I will start working on the github and the wiki of DevSports
+* I am not familiar with the creation of the wiki so I have to learn.
 ## Luis:
+* 
+* 
+* 
 ## Andres:
+* 
+* 
+* 
 # Week 4:
-## David:
+## David: 
+* I start working on the wiki and i investigated how it was done
+* 
+* 
 ## Luis:
+* 
+* 
+* 
 ## Andres:
+* 
+* 
+* 
 # Week 5:
 ## David:
+* 
+* 
+* 
 ## Luis:
+* 
+* 
+* 
 ## Andres:
+* 
+* 
+* 
