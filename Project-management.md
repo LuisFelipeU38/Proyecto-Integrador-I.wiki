@@ -35,7 +35,7 @@ This was the first week of the project so we all did the same, We formed the tea
 * We don't have everything fully defined yet, so in order to make all the points, we'll have to meet and discuss it.
 ### Andres:
 * I search for backgrounds similars from us proyect.
-* I will do the specific requeriments, from 3 to 3.4.
+* I will do the specific requeriments, from 3 to 3.6.
 * I need to talk whit mi partners for have the greastest version of the requeriments.
 ## Week 5(August 14):
 Delivery of the draft and the video.
@@ -48,7 +48,7 @@ Delivery of the draft and the video.
 * I will start to help with the missing points, and to upload everything on the wiki.
 * I have evaluations this week so I will be busier than the other weeks.
 ### Andres:
-* I did all the specific requeriments, from 3 to 3.4.with the help of my teammates.
+* I did all the specific requeriments, from 3 to 3.6.with the help of my teammates.
 * I will start to do the video.
 * I need to do the requeriments possible, what we can do in the semester.
 
