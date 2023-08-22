@@ -42,9 +42,9 @@ This was the first week of the project so we all did the same, We formed the tea
 * 
 # Week 5:
 ## David:
-* 
-* 
-* 
+* I did all the introduction from point 1 to 1.4 with the help of my teammates
+* I will start to help with the missing points, and to upload everything on the wiki
+* I have evaluations this week so I will be busier than the other weeks.
 ## Luis:
 * 
 * 
