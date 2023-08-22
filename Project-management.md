@@ -8,7 +8,7 @@ Develop class assignments and add them to the wiki
 # Record top 12 Requirements:
 The record of top 12 requirements is found in: **[4. Video](Video#heading--1)**
 
-Weekly Meetings:
+# Weekly Meetings:
 We did the weekly meetings on discord, these were held on Fridays after we all finished classes. We reviewed what we had to do for this week and decided how we would do it, when, and distributed the work if necessary. Sometimes we also had meetings at the university, since we shared classes, so we took the opportunity to talk about work and what we had to do.
 We also keep a note of: What did you do last week? What are you going to do this week? Are there any obstacles in the way? weekly
 # Week 1:
