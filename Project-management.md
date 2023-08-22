@@ -28,7 +28,7 @@ This was the first week of the project so we all did the same, We formed the tea
 # Week 4:
 ## David: 
 * I start working on the wiki and i investigated how it was done
-* 
+* I will do the introduction of the project, from 1 to 1.4
 * 
 ## Luis:
 * 
