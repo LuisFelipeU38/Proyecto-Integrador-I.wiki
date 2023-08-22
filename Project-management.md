@@ -22,7 +22,7 @@ This was the first week of the project so we all did the same, We formed the tea
 * We are not familiar with the design of the application layers.
 ### Andres:
 * I did the django/github assignment.
-* I will working in the create of requeriments.
+* I will working in the create of requirements.
 * I want to have more domain about the problem.
 ## Week 4:
 ### David: 
@@ -35,7 +35,7 @@ This was the first week of the project so we all did the same, We formed the tea
 * We don't have everything fully defined yet, so in order to make all the points, we'll have to meet and discuss it.
 ### Andres:
 * I search for backgrounds similars from us¿ proyect.
-* I will do the specific requeriments, from 3 to 3.6.
+* I will do the specific requirements, from 3 to 3.6.
 * I need to talk with my partners, to have the best version of the requirements.
 ## Week 5(August 14):
 Delivery of the draft and the video.
@@ -48,9 +48,9 @@ Delivery of the draft and the video.
 * I will start to help with the missing points, and i will organize the video and its recording.
 * I have evaluations this week so I will be busier than the other weeks.
 ### Andres:
-* I did all the specific requeriments, from 3 to 3.6. with the help of my teammates.
+* I did all the specific requirements, from 3 to 3.6. with the help of my teammates.
 * I will start to helping with the video.
-* I need to do the requeriments possible, that we can do them during the semester.
+* I need to do the requirements possible, that we can do them during the semester.
 
 ### As a team we record the video with the top 12 requirements, and finished this first assignment of the project.
 
