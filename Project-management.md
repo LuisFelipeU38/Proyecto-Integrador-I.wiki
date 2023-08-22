@@ -36,7 +36,7 @@ This was the first week of the project so we all did the same, We formed the tea
 ### Andres:
 * I search for backgrounds similars from us¿ proyect.
 * I will do the specific requeriments, from 3 to 3.6.
-*I need to talk with my partners, to have the best version of the requirements.
+* I need to talk with my partners, to have the best version of the requirements.
 ## Week 5(August 14):
 Delivery of the draft and the video.
 ### David:
