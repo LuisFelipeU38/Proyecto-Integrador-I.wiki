@@ -60,4 +60,4 @@ We did this with the quick retrospective analysis. After finishing the delivery,
 
 We did this on a board, this is the result:
 
-![](https://imgur.com/a/wACQdRu )
+![Wd00Zxa](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/assets/89051979/01c4912d-fd4f-4ea0-bcd9-c8dc4cceb196)
