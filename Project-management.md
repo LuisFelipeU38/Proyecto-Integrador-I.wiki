@@ -17,9 +17,9 @@ This was the first week of the project so we all did the same, We formed the tea
 * I will start working on the github and the wiki of DevSports
 * I am not familiar with the creation of the wiki so I have to learn.
 ### Luis:
-* 
-* 
-* 
+* I did the django/github assignment.
+* I will start working on the product vision and product vision board.
+* We are not familiar with the design of the application layers.
 ### Andres:
 * 
 * 
@@ -30,9 +30,9 @@ This was the first week of the project so we all did the same, We formed the tea
 * I will do the introduction of the project, from 1 to 1.4 and help with the requirements.
 * We don't have everything fully defined yet, so in order to make all the points, we'll have to meet and discuss it.
 ### Luis:
-* 
-* 
-* 
+* I designed the presentation about problems, needs, opportunities and requirements of the proposal.
+* I will start searching information to help solving the wiki project.
+* We don't have everything fully defined yet, so in order to make all the points, we'll have to meet and discuss it.
 ### Andres:
 * 
 * 
@@ -44,9 +44,9 @@ Delivery of the draft and the video.
 * I will start to help with the missing points, and to upload everything on the wiki
 * I have evaluations this week so I will be busier than the other weeks.
 ### Luis:
-* 
-* 
-* 
+* I did point number 2 of the wiki page.
+* I will start to help with the missing points, and to upload everything on the wiki.
+* I have evaluations this week so I will be busier than the other weeks.
 ### Andres:
 * 
 * 
