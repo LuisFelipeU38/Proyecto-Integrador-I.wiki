@@ -59,3 +59,5 @@ We did this with the quick retrospective analysis. After finishing the delivery,
 
 
 We did this on a board, this is the result:
+
+![](https://imgur.com/a/wACQdRu )
