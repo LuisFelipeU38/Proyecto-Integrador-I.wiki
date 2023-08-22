@@ -40,7 +40,8 @@ The "DevSport" software application is designed to be used by football academies
 
 #  1.3. Product Overview
 # 1.3.1. Product perspective
-In our case it does not apply since the system that will be created is not part of any other larger system.
+In our case we only have connection with the payment systems of the banks.
+Link diagram: https://www.canva.com/design/DAFsOuwJzCg/Zl9i4bnZ4Nlaldu5GMdNvQ/edit?utm_content=DAFsOuwJzCg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 ![image](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/assets/92939800/91648d40-c4d7-4f2a-bbfa-e8745958822c)
 
 
