@@ -31,7 +31,7 @@ This was the first week of the project so we all did the same, We formed the tea
 ## David: 
 * I start working on the wiki and i investigated how it was done
 * I will do the introduction of the project, from 1 to 1.4
-* 
+* We don't have everything fully defined yet, so in order to make all the points, we'll have to meet and discuss it.
 ## Luis:
 * 
 * 
