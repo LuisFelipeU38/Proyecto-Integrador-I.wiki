@@ -5,7 +5,8 @@ Report retrospective (the team must answer: What should we continue to do (best 
 
 Develop class assignments and add them to the wiki
 
-### The record of top 12 requirements is found in: **[4. Video](Video#heading--1)**
+# Record top 12 Requirements:
+The record of top 12 requirements is found in: **[4. Video](Video#heading--1)**
 
 Weekly Meetings:
 We did the weekly meetings on discord, these were held on Fridays after we all finished classes. We reviewed what we had to do for this week and decided how we would do it, when, and distributed the work if necessary. Sometimes we also had meetings at the university, since we shared classes, so we took the opportunity to talk about work and what we had to do.
@@ -57,7 +58,7 @@ Delivery of the draft and the video.
 
 ### As a team we record the video with the top 12 requirements, and finished this first assignment of the project.
 
-## Report retrospective:
+#Report retrospective:
 We did this with the quick retrospective analysis. After finishing the delivery, we met, this meeting lasted 45 minutes and we all agreed what to continue, what to stop, what to innovate and what to do next.
 
 
