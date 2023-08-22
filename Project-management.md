@@ -29,7 +29,7 @@ This was the first week of the project so we all did the same, We formed the tea
 * 
 # Week 4:
 ## David: 
-* I start working on the wiki and i investigated how it was done
+* I investigated how the wiki was done, and make it, also i did the index and uploaded the draft for us to edit.
 * I will do the introduction of the project, from 1 to 1.4
 * We don't have everything fully defined yet, so in order to make all the points, we'll have to meet and discuss it.
 ## Luis:
@@ -54,3 +54,5 @@ Delivery of the draft and the video.
 * 
 * 
 * 
+
+### As a team we record the video with the top 12 requirements, and finished this first assignment of the project.
