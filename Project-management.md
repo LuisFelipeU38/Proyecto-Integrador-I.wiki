@@ -23,7 +23,7 @@ This was the first week of the project so we all did the same, We formed the tea
 ### Andres:
 * I did the django/github assignment.
 * I will working in the create of requeriments.
-* I want to have more dominion about we problem.
+* I want to have more domain about the problem.
 ## Week 4:
 ### David: 
 * I investigated how the wiki was done, and make it, also i did the index and uploaded the draft for us to edit.
@@ -34,23 +34,23 @@ This was the first week of the project so we all did the same, We formed the tea
 * I will start searching information to help solving the wiki project.
 * We don't have everything fully defined yet, so in order to make all the points, we'll have to meet and discuss it.
 ### Andres:
-* I search for backgrounds similars from us proyect.
+* I search for backgrounds similars from us¿ proyect.
 * I will do the specific requeriments, from 3 to 3.6.
-* I need to talk whit mi partners for have the greastest version of the requeriments.
+*I need to talk with my partners, to have the best version of the requirements.
 ## Week 5(August 14):
 Delivery of the draft and the video.
 ### David:
 * I did all the introduction from point 1 to 1.4 with the help of my teammates
 * I will start to help with the missing points, and to upload everything on the wiki
-* I have evaluations this week so I will be busier than the other weeks.
+* I have evaluations this week so I will be busier than other weeks.
 ### Luis:
 * I did point number 2 of the wiki page.
-* I will start to help with the missing points, and to upload everything on the wiki.
+* I will start to help with the missing points, and i will organize the video and its recording.
 * I have evaluations this week so I will be busier than the other weeks.
 ### Andres:
-* I did all the specific requeriments, from 3 to 3.6.with the help of my teammates.
-* I will start to do the video.
-* I need to do the requeriments possible, what we can do in the semester.
+* I did all the specific requeriments, from 3 to 3.6. with the help of my teammates.
+* I will start to helping with the video.
+* I need to do the requeriments possible, that we can do them during the semester.
 
 ### As a team we record the video with the top 12 requirements, and finished this first assignment of the project.
 
