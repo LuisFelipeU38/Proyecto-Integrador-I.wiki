@@ -56,3 +56,9 @@ Delivery of the draft and the video.
 * 
 
 ### As a team we record the video with the top 12 requirements, and finished this first assignment of the project.
+
+## Report retrospective:
+We did this with the quick retrospective analysis. After finishing the delivery, we met, this meeting lasted 45 minutes and we all agreed what to continue, what to stop, what to innovate and what to do next.
+
+
+We did this on a board, this is the result:
