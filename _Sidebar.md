@@ -1,14 +1,11 @@
-Entrega 2:
-**[1.-Introduction](1. Architecture & Data#heading--1)**
+# Entrega 2:
 
+**[1. Architecture](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/1.-Architecture-&-Data)**
 
-**[2. References](2. Mockups#heading--1)**
+**[2. MockUps](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/2.-Mockups)**
 
+**[3. Repository](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/3.-Repository)**
 
-**[3. Requirements](3. Repository#heading--1)**
+**[4. Video](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/4.-Video)**
 
-
-**[4. Video](4. Video#heading--1)**
-
-
-**[5. Project Management](5. Project management#heading--1)**
+**[5. Project Management](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/5.-Project-management)**
