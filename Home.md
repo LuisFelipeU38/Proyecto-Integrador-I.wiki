@@ -3,4 +3,4 @@
 **[Entrega 1](Entrega1#heading--1)** Indice
 
 
-[Entrega 2](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/Indice-Entrega-2)
+[Entrega 2](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/Indice-Entrega-2) Indice
