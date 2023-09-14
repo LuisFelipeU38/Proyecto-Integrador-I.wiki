@@ -1,5 +1,5 @@
 Entrega 2:
-**[1.Introduction](1. Architecture & Data#heading--1)**
+**[1.-Introduction](1. Architecture & Data#heading--1)**
 
 
 **[2. References](2. Mockups#heading--1)**
