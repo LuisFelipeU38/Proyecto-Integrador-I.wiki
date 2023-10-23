@@ -2,7 +2,7 @@
 
 **[1. Architecture](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/1.-Architecture-&--Data)**
 
-**[2. MockUps](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/2.-Mockups)**
+**[2. Corporate Image](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/2.-Corporate-Image)**
 
 **[3. Repository](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/3.-Repository)**
 
