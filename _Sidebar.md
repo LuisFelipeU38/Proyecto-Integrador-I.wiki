@@ -1,4 +1,4 @@
-# Entrega 2:
+# Entrega 3:
 
 **[1. Architecture](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/1.-Architecture-&-Data)**
 
