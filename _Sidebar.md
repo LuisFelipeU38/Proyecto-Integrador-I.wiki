@@ -1,6 +1,6 @@
 # Entrega 3:
 
-**[1. Architecture](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/1.-Architecture-&-Data)**
+**[1. Architecture][(https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/1.-Architecture-&-Data)](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/1.-Architecture-&--Data)**
 
 **[2. MockUps](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/2.-Mockups)**
 
