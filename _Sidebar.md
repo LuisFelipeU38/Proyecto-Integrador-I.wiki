@@ -4,7 +4,7 @@
 
 **[2. Corporate Image](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/2.-Corporate-Image)**
 
-**[3. Repository](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/3.-Repository)**
+**[3. Repository](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/3.-GitHub-Repository)**
 
 **[4. Video](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/4.-Video)**
 
