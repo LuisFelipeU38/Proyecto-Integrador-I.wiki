@@ -1,11 +1,10 @@
-# Entrega 3:
+# Entrega 4:
 
-**[1. Architecture](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/1.-Architecture-&--Data)**
 
-**[2. Corporate Image](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/2.-Corporate-Image)**
+**[1. Project Requirements](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/1.-Project-Requirements)**
 
-**[3. Repository](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/3.-GitHub-Repository)**
+**[2. Poster](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/2.-Poster)**
 
-**[4. Video](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/4.-Video-Deliverable3)**
+**[3. Usability Analysis](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/3.-Usability-Analysis)**
 
-**[5. Project Management](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/5.-Project-management-Deliverable3)**
+**[4. Future Work](https://github.com/LuisFelipeU38/Proyecto-Integrador-I/wiki/4.-Future-Work)**
